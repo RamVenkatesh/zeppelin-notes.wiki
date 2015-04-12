@@ -17,11 +17,20 @@ https://www.dropbox.com/s/nhv5j42qsybldh4/zeppelin-0.5.0-SNAPSHOT.tar.gz?dl=0
 
 6. Optional: If you have the Hive metastore installed and are planning to reference the Hive metastore from within SparkSql, you also need to have a valid hive-site.xml that contains the location to the metastore as follows:
 
-```
+    ```
     <configuration>
     <property>
       <name>hive.metastore.uris</name>
       <value>thrift://metastore_host:9083</value>
     </property>
     </configuration>`
-```
+    ```
+7. To configure the Spark interpreter for yarn-cluster mode, ensure that the following properties are set in your interpreter page:
+
+|Property Name  | Value |
+|------------- | -------------|
+|master  | yarn-client|
+|spark.driver.extraJavaOptions | -Dhdp.version=2.2.5.0-2644|
+|spark.home|/usr/hdp/current/spark-client/|
+|spark.yarn.am.extraJavaOptions|-Dhdp.version=2.2.5.0-2644|
+|spark.yarn.jar|file:///path_zep_install/interpreter/spark/zeppelin-spark-0.5.0-SNAPSHOT.jar|
