@@ -16,7 +16,7 @@ https://www.dropbox.com/s/nhv5j42qsybldh4/zeppelin-0.5.0-SNAPSHOT.tar.gz?dl=0
     ```
 5. Change HADOOP_CONF_DIR to point to your location of the Hadoop configuration files. At a minimum you will need core-site.xml and yarn-site.xml.
 
-6. Optional: If you have the Hive metastore installed and are planning to reference the Hive metastore from within SparkSql, you also need to have a valid hive-site.xml that contains the location to the metastore as follows:
+6. Optional: If you have the Hive metastore installed and are planning to reference the Hive metastore from within SparkSql, you also need to have a valid hive-site.xml in your zeppelin/conf directory that contains the location to the metastore as follows:
 
     ```
     <configuration>
