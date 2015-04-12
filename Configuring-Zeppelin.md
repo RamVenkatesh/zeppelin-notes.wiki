@@ -5,7 +5,7 @@ Steps to configure Zeppelin:
 1. Build Zeppelin. You can follow the instructions in [[Building Zeppelin]] or just use the following tarball:
 https://www.dropbox.com/s/nhv5j42qsybldh4/zeppelin-0.5.0-SNAPSHOT.tar.gz?dl=0 
 
-2. install HDP Spark on the gateway node. 
+2. Install HDP Spark on the gateway node. 
 
 3. Get the hdp version, you are going to need it soon. You can get it by running `hdp-select status hadoop-client | sed 's/hadoop-client - \(.*\)/\1/'`, it will print out something like **2.2.4.0-2633**.
 
