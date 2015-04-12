@@ -1,4 +1,4 @@
-These instructions have been tried against the HDP 1.2.1 Spark distro and a Hadoop 2.6 cluster.
+These instructions have been tried against the HDP 1.2.1 Spark distro and a HDP 2.2.4 (Hadoop 2.6) cluster.
 
 Steps to configure Zeppelin:
 
