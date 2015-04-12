@@ -1,0 +1,27 @@
+These instructions have been tried against the HDP 1.2.1 Spark distro and a Hadoop 2.6 cluster.
+
+Steps to configure Zeppelin:
+
+1. Build Zeppelin. You can follow the instructions in [[Building Zeppelin]] or just use the following tarball:
+https://www.dropbox.com/s/nhv5j42qsybldh4/zeppelin-0.5.0-SNAPSHOT.tar.gz?dl=0 
+
+2. install HDP Spark on the gateway node. 
+
+3. Get the hdp version, you are going to need it soon. You can get it by running `hdp-select status hadoop-client | sed 's/hadoop-client - \(.*\)/\1/'`, it will print out something like **2.2.4.0-2633**.
+
+4. Edit conf/zeppelin-env.sh to add the following lines:
+    export HADOOP_CONF_DIR=/etc/hadoop/conf
+    export ZEPPELIN_JAVA_OPTS="-Dhdp.version=2.2.4.0-2633"
+
+5. Change HADOOP_CONF_DIR to point to your location of the Hadoop configuration files. At a minimum you will need core-site.xml and yarn-site.xml.
+
+6. Optional: If you have the Hive metastore installed and are planning to reference the Hive metastore from within SparkSql, you also need to have a valid hive-site.xml that contains the location to the metastore as follows:
+
+```
+    <configuration>
+    <property>
+      <name>hive.metastore.uris</name>
+      <value>thrift://metastore_host:9083</value>
+    </property>
+    </configuration>`
+```
