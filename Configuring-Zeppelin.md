@@ -34,4 +34,4 @@ https://www.dropbox.com/s/nhv5j42qsybldh4/zeppelin-0.5.0-SNAPSHOT.tar.gz?dl=0
 |spark.driver.extraJavaOptions | -Dhdp.version=2.2.5.0-2644|
 |spark.home|/usr/hdp/current/spark-client/|
 |spark.yarn.am.extraJavaOptions|-Dhdp.version=2.2.5.0-2644|
-|spark.yarn.jar|file:///path_zep_install/interpreter/spark/zeppelin-spark-0.5.0-SNAPSHOT.jar|
+|spark.yarn.jar|file:///path_to_zeppelin_install/interpreter/spark/zeppelin-spark-0.5.0-SNAPSHOT.jar|
