@@ -6,5 +6,3 @@ Build using the following command:
 
 mvn clean install -DskipTests -Pspark-1.2 -Phadoop-2.6 -Pyarn 
 
-Alternatively, you can use my tarball from https://www.dropbox.com/s/nhv5j42qsybldh4/zeppelin-0.5.0-SNAPSHOT.tar.gz?dl=0.
-
