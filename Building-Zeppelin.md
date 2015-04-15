@@ -1,5 +1,7 @@
 Checkout the Zeppelin sources from https://github.com/apache/incubator-zeppelin.git
 
+Apply the PR for https://issues.apache.org/jira/browse/ZEPPELIN-33
+
 Make sure you are pointing to the Hortonworks maven repository for Spark at http://repo.hortonworks.com/content/repositories/releases (this is for https://issues.apache.org/jira/browse/SPARK-4461 which is fixed in Spark 1.3 but is also backported in the HDP distro).
 
 Build using the following command: 
