@@ -35,3 +35,11 @@ https://www.dropbox.com/s/nhv5j42qsybldh4/zeppelin-0.5.0-SNAPSHOT.tar.gz?dl=0
 |spark.home|/usr/hdp/current/spark-client/|
 |spark.yarn.am.extraJavaOptions|-Dhdp.version=2.2.5.0-2644|
 |spark.yarn.jar|file:///path_to_zeppelin_install/interpreter/spark/zeppelin-spark-0.5.0-SNAPSHOT.jar|
+
+8. Create a directory on HDFS for the user that the zeppelin server will be running as. For example, if your user is called zeppelin, create a directory called /user/zeppelin
+````
+su hdfs
+hdfs dfs -mkdir /user/zeppelin;hdfs dfs -chown zeppelin:hdfs /user/zeppelin
+
+````
+
